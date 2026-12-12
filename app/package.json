@@ -12,13 +12,16 @@
     "eslint-plugin-react-hooks": "^4.6.0"
   },
   "dependencies": {
-    "@forge/api": "^8.5.0",
-    "@forge/bridge": "7.3.0-next.12",
+    "@forge/api": "8.6.0",
+    "@forge/bridge": "7.5.0",
     "@forge/kvs": "^2.1.2",
-    "@forge/react": "12.5.0-next.2",
+    "@forge/react": "12.6.1",
     "@forge/resolver": "2.0.2",
     "react": "^18.2.0"
   },
   "type": "module",
-  "description": "Recordable: OSHA injury and illness recordkeeping desk for Jira Service Management (29 CFR Part 1904), with establishments in Assets."
+  "description": "Recordable: OSHA injury and illness recordkeeping desk for Jira Service Management (29 CFR Part 1904), with establishments in Assets.",
+  "overrides": {
+    "prosemirror-view": "^1.42.3"
+  }
 }
